@@ -194,4 +194,4 @@ The offline tests cover deterministic checks, speech alignment, WAV handling, ca
 
 ## AI assistance
 
-I used ChatGPT and a coding agent to draft and review code, tests, and documentation, and to troubleshoot local runs. I supplied the listening labels used to calibrate silence detection.
+I used Codex to draft and review code, tests, and documentation, and to troubleshoot local runs. I supplied the listening labels used to calibrate silence detection.
